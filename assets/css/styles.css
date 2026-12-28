@@ -1174,7 +1174,7 @@ figure.media figcaption {
 }
 .persona-id h3 { margin: 0; font-size: 1.45rem; }
 .persona-meta { margin: 0.5rem 0 0; }
-.persona-avatar { width: 88px; height: 88px; border-radius: 50%; display: block; flex: 0 0 auto; }
+.persona-avatar { width: 88px; height: 88px; border-radius: 16px; object-fit: contain; display: block; flex: 0 0 auto; }
 .persona-rule { border: 0; border-top: 1px solid var(--line); margin: 1.75rem 0; }
 .persona-body h4 {
   font-family: var(--font-display);
